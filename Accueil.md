@@ -1,0 +1,1 @@
+Bonjour et bienvenu sur le wiki de l’atelier EcoMétropole Laurentienne. Plus d’information suivront.
