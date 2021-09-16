@@ -3,6 +3,6 @@
 Source: Wikipedia. « Marshall Islands stick chart ». En ligne: https://en.wikipedia.org/wiki/Marshall_Islands_stick_chart. Visité le 16 septembre 2021.
 
 
-![Carte de la roche de Bedolina à Valcamonica](https://editionsalto.com/wp-content/uploads/unnamed-2-3.jpg?v=3e8d115eb4b3)
+![Carte de la roche de Bedolina à Valcamonica](http://www.rupestre.net/tracce/1-11/Image14.gif)
 
 Source: Rupestre.net. « The Map of Bedolina, Valcamonica Rock Art ». En ligne : http://www.rupestre.net/tracce/?p=2422. Consulté le 16 septembre 2021.
