@@ -8,6 +8,6 @@ Source: Wikipedia. « Marshall Islands stick chart ». En ligne: https://en.wiki
 Source: Rupestre.net. « The Map of Bedolina, Valcamonica Rock Art ». En ligne : http://www.rupestre.net/tracce/?p=2422. Consulté le 16 septembre 2021.
 
 
-![Map of a Thirty-Six Square Mile Surface Area of the Pacific Ocean West of Oahu](https://www.google.ch/url?sa=i&url=https%3A%2F%2Fwww.moma.org%2Fcollection%2Fworks%2F75340&psig=AOvVaw1GOYVZZcx3rkED1iFzyLkZ&ust=1631912812459000&source=images&cd=vfe&ved=0CAgQjRxqFwoTCNjbnpCzhPMCFQAAAAAdAAAAABAD)
+![Map of a Thirty-Six Square Mile Surface Area of the Pacific Ocean West of Oahu](https://www.google.ch/url?sa=i&url=https%3A%2F%2Fwww.moma.org%2Fcollection%2Fworks%2F75340&psig=AOvVaw0B0nMusMa1B4vR2Yu7UV1F&ust=1631913795769000&source=images&cd=vfe&ved=0CAgQjRxqFwoTCOCe0uK2hPMCFQAAAAAdAAAAABAa)
 
 Source: MoMa. « Terry Atkinson, Michael Baldwin ». En ligne : https://www.moma.org/collection/works/75340. Consulté le 16 septembre 2021.
