@@ -1,6 +1,6 @@
 # Introduction
 
-Bonjour et bienvenu sur le wiki de l’atelier EcoMétropole Laurentienne !
+Bonjour et bienvenue sur le wiki de l’atelier EcoMétropole Laurentienne !
 
 Ce wiki est hébergé sur le système « GitHub », principalement utilisé dans le monde du développement informatique, mais aussi dans le développement web et dans la recherche. GitHub est un outil simple et puissant qui se base sur le [logiciel de version décentralisé Git](https://fr.wikipedia.org/wiki/Git).
 
