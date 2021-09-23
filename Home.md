@@ -23,4 +23,4 @@ Il y a évidemment d’autres raisons d’utiliser GitHub, par exemple, c’est 
 
 # Comment faire
 
-Pour créer une nouvelle page du wiki, il vous suffit de cliquer sur le bouton *nouvelle page* ou **new page** à droite de l’écran. Vous pouvez alors donner à cette page le nom que vous voulez et y écrire ce que vous voulez. Une fois le contenu rédigé, vous pouvez décrire ce que vous venez de faire dans la boite *Message d’édition* qui se trouve sous la boite de rédaction, et appuyer sur le bouton *Sauvegarder la page*. Le message d’édition vous permettra de vous souvenir des modifications apportées au contenu de la page plus tard.
+Pour créer une nouvelle page du wiki, il vous suffit de cliquer sur le bouton **nouvelle page** ou **new page** à droite de l’écran. Vous pouvez alors donner à cette page le nom que vous voulez et y écrire ce que vous voulez. Une fois le contenu rédigé, vous pouvez décrire ce que vous venez de faire dans la boite **Message d’édition** qui se trouve sous la boite de rédaction, et appuyer sur le bouton **Sauvegarder la page**. Le message d’édition vous permettra de vous souvenir des modifications apportées au contenu de la page plus tard.
