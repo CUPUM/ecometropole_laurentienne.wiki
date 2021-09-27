@@ -12,4 +12,6 @@ Source: Rupestre.net. « The Map of Bedolina, Valcamonica Rock Art ». En ligne
 
 Source: MoMa. « Terry Atkinson, Michael Baldwin ». En ligne : https://www.moma.org/collection/works/75340. Consulté le 16 septembre 2021.
 
+![First Geological Map of Canada Created by William Logan for the Geological Survey of Canada in 1864. (map by William Logan, courtesy Geological Survey of Canada)](https://d3d0lqu00lnqvz.cloudfront.net/media/media/2bebe9b8-7dbd-4569-9cc1-fb24d96fa6de.jpg)
+
 EDITION!!!
