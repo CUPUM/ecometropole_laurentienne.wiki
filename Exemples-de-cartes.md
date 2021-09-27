@@ -7,11 +7,6 @@ Source: Wikipedia. « Marshall Islands stick chart ». En ligne: https://en.wiki
 
 Source: Rupestre.net. « The Map of Bedolina, Valcamonica Rock Art ». En ligne : http://www.rupestre.net/tracce/?p=2422. Consulté le 16 septembre 2021.
 
-
-![Map of a Thirty-Six Square Mile Surface Area of the Pacific Ocean West of Oahu](https://www.google.ch/url?sa=i&url=https%3A%2F%2Fwww.moma.org%2Fcollection%2Fworks%2F75340&psig=AOvVaw0B0nMusMa1B4vR2Yu7UV1F&ust=1631913795769000&source=images&cd=vfe&ved=0CAgQjRxqFwoTCOCe0uK2hPMCFQAAAAAdAAAAABAa)
-
-Source: MoMa. « Terry Atkinson, Michael Baldwin ». En ligne : https://www.moma.org/collection/works/75340. Consulté le 16 septembre 2021.
-
 ![First Geological Map of Canada Created by William Logan for the Geological Survey of Canada in 1864. (map by William Logan, courtesy Geological Survey of Canada)](https://d3d0lqu00lnqvz.cloudfront.net/media/media/2bebe9b8-7dbd-4569-9cc1-fb24d96fa6de.jpg)
 
 Source : First Geological Map of Canada Created by William Logan for the Geological Survey of Canada in 1864. (map by William Logan, courtesy Geological Survey of Canada).
