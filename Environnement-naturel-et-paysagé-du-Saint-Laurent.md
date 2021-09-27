@@ -1,7 +1,13 @@
 Le fleuve Saint-Laurent constitue l’un des systèmes hydrographiques les plus importants en Amérique du Nord. Il se situe au 17e rang mondial en termes de longueur et au 15e en matière de débit. Celui-ci a été formé il y a plus de 10 000 ans par le mouvement des glaciers et le retrait des mers de Goldwaith et de Champlain.[^1] D’une longueur de 1197 km  et d’une superficie de 1,6 million km2[^2] et d’une superficie de 1,6 million km2[^3], il comprend trois secteurs hydromorphologiques distincts soit, le tronçon fluvial, l’estuaire et le golfe. Ces trois secteurs comportent des différences aux niveaux de leur salinité, leur profondeur ainsi que leurs marées[^4].
 
 Tableau 1 – Composition du fleuve Saint-Laurent
-![Composition du Saint-Laurent](https://user-images.githubusercontent.com/91078928/134974118-521ac952-83bf-4214-a548-5ff08f11ad59.png)
+
+|    | **Tronçon fluvial** | **Estuaire** | **Golfe** |
+|----|:---------------:|:---------:|:---:|
+| **Descriptif** | Débute à Kingston (Ontario) et se termine au Lac Saint-Pierre, près de Trois-Rivières (Québec) | Se subdivise en trois secteurs : -estuaire fluvial -estuaire moyen -estuaire maritime | Comprend la Côte-Nord et l’île d’Anticosti; et au sud, la Gaspésie et les Îles-de-la-Madelaine |
+| **Largeur** | 1 à 5 km | 40 à 60 km | |300 km et + |
+| **Profondeur** | 2 à 20 m | 300 m et + | 500 m |
+| **Eau** | Douce | Saumâtre | Salée |
 
 
 
