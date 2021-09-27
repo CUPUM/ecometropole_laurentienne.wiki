@@ -18,6 +18,19 @@ Source : First Geological Map of Canada Created by William Logan for the Geologi
 
 ![](https://mapdesign.icaci.org/wp-content/uploads/2014/02/MapCarte58_imhof_walensee_large_detail.png)
 
-Carte des alentours du lac Walensee en Suisse, peint par le cartographe Eduard Imhof (1895–1986) en 1932.
+Source : Carte des alentours du lac Walensee en Suisse, peint par le cartographe Eduard Imhof (1895–1986) en 1932.
+
+![](https://rndrd.com/i/1995-James_Corner-Taking_Measure_Across_the_American_Landscape-Yale_University_Press-New_Haven-87-web.jpg)
+
+Source : Carte produit pour l’ouvrage Taking measures across the American landscape par James Corner, 1996.
+
+![](https://www.atlasofplaces.com/cartography/kartograph-und-kuenstler/#figure-24)
+
+Source : Eduard Imhof (1895–1986) confectionnant une maquette topographique, date inconnue, trouvée sur Atlas of
+Places.
+
+![](https://upload.wikimedia.org/wikipedia/commons/6/6b/Geographie_der_Pflanzen_in_den_Tropen-L%C3%A4ndern_%28cropped%29.jpg)
+
+Source : Cette carte, que Humboldt a appelée Tableau Physique dans sa publication originale, présente quelles espèces de plantes vivent à différentes altitudes du Chimborazo en Équateur. Réalisé dans le cadre de l’ouvrage Essais sur la géographie des plantes produit par Alexander Von Humbolt (1769-1859) et Aimé Bonpland (1773-1858) entre 1799 et 1803.
 
 EDITION!!!
