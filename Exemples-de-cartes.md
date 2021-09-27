@@ -40,4 +40,18 @@ Source : Projet Making Camp pour la Biennal d’architecture de Chicago, par Lat
 
 Source : Projet City in The Desert par OMA, 2006.
 
+![](https://l87r32c95dp1hz05tig4px11-wpengine.netdna-ssl.com/wp-content/uploads/2016/06/utl-1200x0-c-default.jpg)
+
+Source : Cartographie du phénomène d’urbanisation planétaire par Daniel Ibañez et Nikos Katsikis, 2014.
+
+![](https://images.squarespace-cdn.com/content/v1/53c9da28e4b0e7d8eb3e20e3/1405909137413-EYPB2IRFOZS23DF0CCP8/wo_CartoGrounds_Delaminate.jpg)
+
+Source : Exposition Terrains de Cartographie, cartographie stratigraphique de Paris réalisée par Warning Office, 2012.
+
+![](https://placesjournal.org/wp-content/uploads/2011/10/wood-14-maps.jpg)
+
+Source : L’artiste Dennis Wood, dans l’ouvrage Everything Sings, va cartographier une multitude de dimensions de
+son quartier selon des thématiques spécifiques et en proposant de nouvelles conventions cartographiques,
+2013.
+
 EDITION!!!
