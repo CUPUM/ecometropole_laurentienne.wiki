@@ -24,13 +24,25 @@ Source : Carte des alentours du lac Walensee en Suisse, peint par le cartographe
 
 Source : Carte produit pour l’ouvrage Taking measures across the American landscape par James Corner, 1996.
 
-![](https://www.atlasofplaces.com/atlas-of-places-images/ATLAS-OF-PLACES-EDUARD-IMHOF-KARTOGRAPH-UND-KU%CC%88NSTLER-IMG-1.jpg)
-
-Source : Eduard Imhof (1895–1986) confectionnant une maquette topographique, date inconnue, trouvée sur Atlas of
-Places.
-
 ![](https://journals.openedition.org/cybergeo/docannexe/image/25478/img-7.jpg)
 
 Source : Cette carte, que Humboldt a appelée Tableau Physique dans sa publication originale, présente quelles espèces de plantes vivent à différentes altitudes du Chimborazo en Équateur. Réalisé dans le cadre de l’ouvrage Essais sur la géographie des plantes produit par Alexander Von Humbolt (1769-1859) et Aimé Bonpland (1773-1858) entre 1799 et 1803.
+
+![](http://indexatlas.net/Images/Books/DWN0010.jpg)
+
+Source : Carte utilisant la méthode d’analyse en couches (« layers ») développée par Ian McHarg, tirée de son ouvrage Design with Nature (1969). Considéré comme révolutionnaire à l’époque, Design with Nature propose une planification et conception territoriale intégrant l’ensemble des composantes paysagères, des réalités géologiques en passant par les habitats écologiques, les pratiques sociales et les monuments patrimoniaux. L’idée est d’évaluer, en s’appuyant sur une étude cartographique, quels sont les usages compatibles. Cette méthode a permis de structurer les premiers logiciels GIS.
+
+![](https://actar.com/wp-content/uploads/2017/03/ManyNorths_samplepages-3.jpg)
+
+Source : Cette carte situe là où le Nord canadien débute, selon différentes sources ou différentes données scientifiques.
+Cette carte fait partie de l’ouvrage Many Norths publié par le bureau torontois Lateral Office, 2014.
+
+![](https://payload.cargocollective.com/1/7/254933/10634681/Web_Lookout_Tech_1000.jpg)
+
+Source : Projet Making Camp pour la Biennal d’architecture de Chicago, par Latteral Office, 2015.
+
+![](https://cdn.sanity.io/images/5azy6oei/production/5873a506edfb2d3d81dda59566a2f5556356cb42-2992x2014.jpg)
+
+Source : Projet City in The Desert par OMA, 2006.
 
 EDITION!!!
