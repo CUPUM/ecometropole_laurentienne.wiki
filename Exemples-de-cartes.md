@@ -29,7 +29,7 @@ Source : Carte produit pour l’ouvrage Taking measures across the American land
 Source : Eduard Imhof (1895–1986) confectionnant une maquette topographique, date inconnue, trouvée sur Atlas of
 Places.
 
-![](https://upload.wikimedia.org/wikipedia/commons/6/6b/Geographie_der_Pflanzen_in_den_Tropen-L%C3%A4ndern_%28cropped%29.jpg)
+![](https://journals.openedition.org/cybergeo/docannexe/image/25478/img-7.jpg)
 
 Source : Cette carte, que Humboldt a appelée Tableau Physique dans sa publication originale, présente quelles espèces de plantes vivent à différentes altitudes du Chimborazo en Équateur. Réalisé dans le cadre de l’ouvrage Essais sur la géographie des plantes produit par Alexander Von Humbolt (1769-1859) et Aimé Bonpland (1773-1858) entre 1799 et 1803.
 
