@@ -2,12 +2,12 @@ Le fleuve Saint-Laurent constitue l’un des systèmes hydrographiques les plus 
 
 Tableau 1 – Composition du fleuve Saint-Laurent
 
-|    | **Tronçon fluvial** | **Estuaire** | **Golfe** |
-|----|:---------------:|:---------:|:---:|
+|                | **Tronçon fluvial** | **Estuaire** | **Golfe** |
+|----------------|:-------------------:|:------------:|:---------:|
 | **Descriptif** | Débute à Kingston (Ontario) et se termine au Lac Saint-Pierre, près de Trois-Rivières (Québec) | Se subdivise en trois secteurs : -estuaire fluvial -estuaire moyen -estuaire maritime | Comprend la Côte-Nord et l’île d’Anticosti; et au sud, la Gaspésie et les Îles-de-la-Madelaine |
-| **Largeur** | 1 à 5 km | 40 à 60 km | |300 km et + |
-| **Profondeur** | 2 à 20 m | 300 m et + | 500 m |
-| **Eau** | Douce | Saumâtre | Salée |
+| **Largeur**    | 1 à 5 km            | 40 à 60 km   | 300 km et + |
+| **Profondeur** | 2 à 20 m            | 300 m et +   | 500 m       |
+| **Eau**        | Douce               | Saumâtre     | Salée       |
 
 
 
