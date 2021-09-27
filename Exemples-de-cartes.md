@@ -24,7 +24,7 @@ Source : Carte des alentours du lac Walensee en Suisse, peint par le cartographe
 
 Source : Carte produit pour l’ouvrage Taking measures across the American landscape par James Corner, 1996.
 
-![](https://www.atlasofplaces.com/cartography/kartograph-und-kuenstler/#figure-24)
+![](https://www.atlasofplaces.com/atlas-of-places-images/ATLAS-OF-PLACES-EDUARD-IMHOF-KARTOGRAPH-UND-KU%CC%88NSTLER-IMG-1.jpg)
 
 Source : Eduard Imhof (1895–1986) confectionnant une maquette topographique, date inconnue, trouvée sur Atlas of
 Places.
