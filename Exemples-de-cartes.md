@@ -14,4 +14,10 @@ Source: MoMa. « Terry Atkinson, Michael Baldwin ». En ligne : https://www.mom
 
 ![First Geological Map of Canada Created by William Logan for the Geological Survey of Canada in 1864. (map by William Logan, courtesy Geological Survey of Canada)](https://d3d0lqu00lnqvz.cloudfront.net/media/media/2bebe9b8-7dbd-4569-9cc1-fb24d96fa6de.jpg)
 
+Source : First Geological Map of Canada Created by William Logan for the Geological Survey of Canada in 1864. (map by William Logan, courtesy Geological Survey of Canada).
+
+![](https://mapdesign.icaci.org/wp-content/uploads/2014/02/MapCarte58_imhof_walensee_large_detail.png)
+
+Carte des alentours du lac Walensee en Suisse, peint par le cartographe Eduard Imhof (1895–1986) en 1932.
+
 EDITION!!!
