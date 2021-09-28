@@ -53,5 +53,3 @@ Source : Exposition Terrains de Cartographie, cartographie stratigraphique de Pa
 Source : L’artiste Dennis Wood, dans l’ouvrage Everything Sings, va cartographier une multitude de dimensions de
 son quartier selon des thématiques spécifiques et en proposant de nouvelles conventions cartographiques,
 2013.
-
-EDITION!!!
