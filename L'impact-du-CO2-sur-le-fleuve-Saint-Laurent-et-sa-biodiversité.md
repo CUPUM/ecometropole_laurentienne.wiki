@@ -1,4 +1,4 @@
-Tableau 1 - Effets de la hausse du CO2 sur les eaux du fleuve et ses répercussion sur les espèces animales aquatiques
+Tableau 1 - Effets de la hausse du CO2 sur les eaux du fleuve et ses répercussions sur les espèces animales aquatiques
 
 | Données                                 | Climat | Cause(s)                                                                                              | Impacts sur espèces                                                             | exemple(s) d'espèce(s) touchée(s) négativement                          | exemple(s) d'espèce(s) touchée(s) positivement |
 | --------------------------------------- | ------ | ----------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------- | ----------------------------------------------------------------------- | ---------------------------------------------- |
