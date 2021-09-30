@@ -30,7 +30,79 @@ Grands courants identifiés ([Inspiré d'une exposition du MBAM](https://www.mba
 
 Pour consulter les oeuvres répertoriées, visitez la page iconographies du Saint-Laurent.
 
-Un cinquantaine de représentation du fleuve Saint-Laurent ont ainsi été répertorié pour couvrir l'ensemble des périodes historiques. Les oeuvres ont également été localisé sur une carte. Cet échantillonnage a permis d'identifier une région dans laquelle plusieurs oeuvres ont été réalisées, à savoir la région de Charlevoix. 
+Un cinquantaine de représentation du fleuve Saint-Laurent ont ainsi été répertorié pour couvrir l'ensemble des périodes historiques. Les oeuvres ont également été localisé sur une carte. Cet échantillonnage a permis d'identifier une région dans laquelle plusieurs oeuvres ont été réalisées à différentes époques données, à savoir la région de Charlevoix. 
+
+ 
+Étapes 2 : 
+
+Énoncée de départ : ‘’Les motifs récurrents de la représentation paysagère au sein de différents médiums (peinture, cinéma et télévision) permettent de déceler l'attachement et l'identification à des paysages particuliers, conditions primordiales de l'appropriation collective’’. (Montpetit, C., Poullaouec-Gonidec, P. & Saumier, G. (2002).)
+
+Objectif : Identifier les motifs récurrents des représentations picturales des paysages de la région de Charlevoix.
+
+Description du processus d'analyse
+
+Cela a été réalisé par une tempête d'idées. Les motifs récurrents (voir terminologie) ont d'abord été analysé et identifié de manière aléatoire. 
+
+Motif récurrents identifiés :
+
+[...]
+
+Stratégie de classement :
+- Les motifs ont par la suite été classé selon leur positionnement sur l'oeuvre d'art à savoir sur le 1er plan, le 2ème plan et le troisième plan. (abandonnée)
+- Catégorisation par thématique (abandonnée)
+- Nous avons établi une chronologie des motifs récurrents (abandonné)
+- Identification des éléments du paysage absent des représentations picturales (stratégie adoptée)
+
+Identification des éléments absents des représentations picturales :
+- La notion de mouvement : Les représentation picturale présente un cadre immobile alors que le paysage est composé d'éléments mobiles (marée, passage des bateaux, envolées des oiseaux migrateurs, etc.) et qu'il est habituellement perçu comme une séquence.
+- 
+
+[...] À suivre
+
+**Références bibliographiques**
+
+Document de planification
+
+ZIP Saguenay-Charlevoix, MRC de Charlevoix, (2020). Mise en valeur et développement du secteur fluvial dans la MRC de Charlevoix, Plan d’action 2020-2025, récupéré en ligne : http://www.mrccharlevoix.ca/wp-content/uploads/2020/09/Plan-dactions-Fleuve_9-sept-2020-adopt%C3%A9.pdf
+
+Huard, M-A(2019). Plan paysage de la ville de Baie-St-Paul, un guide d’aménagement issu d’une démarche participative pour le devenir du territoire et des paysages, rapport final, récupéré en ligne: https://www.baiesaintpaul.com/loisirs-et-culture/patrimoine/plan-paysage
+
+Enjeux et controverses : 
+
+Desgagnés, É. (30 mars 2021). Plus de 100m$ pour les quais de la traverse de l’isle-aux-coudres, CHOFM Charlevoix, récupéré en ligne https://www.cihofm.com/nouvelles/Plus-de-100M-pour-les-quais-de-la-traverse-de-l-Isle-aux-Coudres-2021-03-30-09-02?fbclid=IwAR2MkpBt-tsv6nQ3w8U2ey1B5C1b4iEhGEVbXIF1N5eTal2PXrmEGuo1oy8
+
+Dufour-Cauchon, K. (12 juillet 2021). Déménagement du quai de Saint-Joseph-de-la-rive: pour ou contre une nouvelle route? Le Charlevoisien,  Récupéré en ligne https://www.lecharlevoisien.com/2021/07/12/demenagement-du-quai-de-saint-joseph-de-la-rive-pour-ou-contre-une-nouvelle-route/
+
+Théorie du paysage : 
+
+Conan, M. (2003). Temps et métaphores du paysage. Presses de l’Université de Montréal. https://books.openedition.org/pum/13882?lang=fr
+
+Maheu Foret, E. (2018). Capter les significations paysagères d’un territoire d’infrastructures. Mémoire de maîtrise. https://papyrus.bib.umontreal.ca/xmlui/handle/1866/21230
+
+Méthodologie (histoire de l’art)
+
+Gagnon, D. (2020). Le paysage et ses rapports avec l'art, la nature et l'environnement, [thèse de doctorat sur mesure Philosophiæ doctor, Université de Laval]., Québec, Canada, https://corpus.ulaval.ca/jspui/handle/20.500.11794/38740
+
+Jannière, H. (2007).  De l’art urbain à l’environnement :le paysage urbain dans les écrits d’urbanisme en France, 1911-1980, Paysage urbain: genèse, représentations, enjeux contemporains, vol 13.  https://doi.org/10.4000/strates.5223
+
+Mendibil, D. (2008). Dispositif, format, posture : une méthode d’analyse de l’iconographie géographique, Epistemología, Historia de la Geografía, Didáctica, Vol.415, https://doi.org/10.4000/cybergeo.16823
+
+Orillard, C. (2003). Contrôler l'image de la ville, Territoires : questions d'images, Vol. 15, https://doi.org/10.4000/labyrinthe.472
+
+Pageot, É.-A. (2007). Paysages, dépaysements. La construction de mythes identitaires dans l’art canadien moderne et contemporain. International Journal of Canadian Studies / Revue internationale d’études canadiennes, (36), 287–305. https://doi.org/10.7202/040786ar
+
+Montpetit, C., Poullaouec-Gonidec, P. & Saumier, G. (2002). Paysage et cadre de vie au Québec : réflexion sur une demande sociale émergente et plurielle. Cahiers de géographie du Québec, 46(128), 165–189. https://doi.org/10.7202/023039ar
+
+Communauté métropolitaine du Québec, (2018). Les paysages et la modernité (1945-aujourd’hui), Les paysages de la CMQ, récupéré en ligne : https://cmquebec.qc.ca/les-paysages-et-la-modernite-1945-aujourdhui/
+
+Zetlaoui-Leger, J. (2012) Qu’est-ce que l’appropriation ?. France. Contribution scientifique et technique sur la notion d’appropriation dans les opérations d’aménagements urbains durable. ffhal01810500f
+
+CÔTÉ, S. DOUTRELEPONT, C. ( N.d) Le fleuve et la mémoire de l’eau : entre Cartier et Aubert de Gaspé,  Université Carleton, récupéré en ligne https://www.ledevoir.com/documents/pdf/fleuve_memoire.pdf
+
+Montpetit,C. , Poullaouec-Gonidec, P. Saumier, G.(2002) « Paysage et cadre de vie au Québec : réflexion sur une demande sociale émergente et plurielle. », Cahiers de géographie du Québec, vol. 46, n° 128, p. 165-189. https://www.erudit.org/fr/revues/cgq/2002-v46-n128-cgq2700/023039ar/
+
+Eddie, C. (n.d). Le 20e siècle de la culture québécoise : la quête d’une identité, Du ministère de la Culture et des Communications.récupéré en ligne https://numerique.banq.qc.ca/patrimoine/details/52327/50861?docref=TXiWOOK0ZlLUFvy1ZC-elw
+ 
 
 
 
