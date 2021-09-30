@@ -1,1 +1,0 @@
-Exploration de la dimension paysagère du fleuve Saint-Laurent à travers un échantillon de représentations picturales. 
