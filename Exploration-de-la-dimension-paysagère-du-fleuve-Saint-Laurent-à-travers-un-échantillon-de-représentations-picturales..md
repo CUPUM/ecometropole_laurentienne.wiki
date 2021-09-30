@@ -45,17 +45,31 @@ Cela a été réalisé par une tempête d'idées. Les motifs récurrents (voir t
 
 Motif récurrents identifiés :
 
-[...]
+La topographie : Montagnes, vallée, falaises, etc.
+La végétation : Arbres, massifs forestiers, plantes, champs, prairies, etc.
+Les saisons : Couleur et lumière.
+Architecture : Bâtiment agricoles, architecture vernaculaire, églises, etc.
+Faune : Oiseaux, etc.
+Fleuve : Bateaux, vagues, etc.
+Infrastructures : Les routes, les ponts, etc. 
 
 Stratégie de classement :
+
 - Les motifs ont par la suite été classé selon leur positionnement sur l'oeuvre d'art à savoir sur le 1er plan, le 2ème plan et le troisième plan. (abandonnée)
 - Catégorisation par thématique (abandonnée)
 - Nous avons établi une chronologie des motifs récurrents (abandonné)
 - Identification des éléments du paysage absent des représentations picturales (stratégie adoptée)
 
 Identification des éléments absents des représentations picturales :
-- La notion de mouvement : Les représentation picturale présente un cadre immobile alors que le paysage est composé d'éléments mobiles (marée, passage des bateaux, envolées des oiseaux migrateurs, etc.) et qu'il est habituellement perçu comme une séquence.
-- 
+
+- La notion de mouvement : Les représentation picturale présente un cadre immobile alors que le paysage est composé d'éléments mobiles (marée, passage des bateaux, envolées des oiseaux migrateurs, etc.). Le paysage est habituellement perçu comme une séquence, un enchainement visuel lorsqu'on progresse dans l'espace. 
+- L’expérience paysagère : La dimension sensorielle et immersive d'un lieux/panorama. (Le son, les odeurs, le toucher, la vue etc.)
+- La mémoire qui rassemble les expériences collectives et individuelle avec un paysage donné. (Paysage d'hier, Paysage d'aujourd'hui, Paysage de demain)
+- Le paysage d’interstice : C'est à dire le paysage qui n'apparait pas dans les cadres de représentation des oeuvres. Ce qui échappe au point de vue.
+
+Constats :
+
+Le paysage s’insère dans un ensemble de dimensions qui dépasse largement le cadre de la représentation picturale. Les limites de ce cadre de représentation amène à un questionnement sur l'existence de limites et les angles de mort 
 
 [...] À suivre
 
@@ -102,7 +116,3 @@ CÔTÉ, S. DOUTRELEPONT, C. ( N.d) Le fleuve et la mémoire de l’eau : entre C
 Montpetit,C. , Poullaouec-Gonidec, P. Saumier, G.(2002) « Paysage et cadre de vie au Québec : réflexion sur une demande sociale émergente et plurielle. », Cahiers de géographie du Québec, vol. 46, n° 128, p. 165-189. https://www.erudit.org/fr/revues/cgq/2002-v46-n128-cgq2700/023039ar/
 
 Eddie, C. (n.d). Le 20e siècle de la culture québécoise : la quête d’une identité, Du ministère de la Culture et des Communications.récupéré en ligne https://numerique.banq.qc.ca/patrimoine/details/52327/50861?docref=TXiWOOK0ZlLUFvy1ZC-elw
- 
-
-
-
