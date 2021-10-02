@@ -11,3 +11,5 @@ Température moyenne à la surface du golfe (oC) pour les saisons d’hiver (jan
 ![Température moyenne à la surface du golfe (oC) pour les saisons d’été (juillet à septembre), obtenues en moyennant les solutions horaires de la solution témoin.](https://www.erudit.org/fr/revues/rseau/2009-v22-n2-rseau3113/037480ar/media/037480arf007n.jpg)
 
 Source: Saucier et coll. 2008. "Modélisation de la circulation dans l’estuaire et le golfe du Saint-Laurent en réponse aux variations du débit d’eau douce et des vents" dans *Revue des sciences de l’eau*. En ligne: https://www.erudit.org/fr/revues/rseau/2009-v22-n2-rseau3113/037480ar/
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/YoefWxPBTNE" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
