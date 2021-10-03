@@ -1,20 +1,20 @@
 **Terminologie** 
 
-Dimension paysagère : Au fin de l'exercice, la dimension paysagère est ici étudiée ‘’comme un concept qualification sociale et culturelle des territoires’’ (Forest, 2018). 
+Dimension paysagère : Aux fins de l'exercice, la dimension paysagère est ici étudiée ‘’comme un concept qualification sociale et culturelle des territoires’’ (Forest, 2018). 
 
 Représentation picturale: L’objet étudié en tant que représentation picturale est majoritairement la peinture comme œuvre d’art. 
 
-Grand courant de l’histoire de l’art québécois et canadien: Tiré des définitions du musée des beaux-arts de Montréal voici ci-dessous les grands courants de l’histoire de l’art du Québec et du Canada qui alimente notre méthodologie: 
+Grand courant de l’histoire de l’art québécois et canadien: tiré des définitions du musée des beaux-arts de Montréal voici ci-dessous les grands courants de l’histoire de l’art du Québec et du Canada qui alimentent notre méthodologie: 
 
-Appropriation collective: ‘’Lʼappropriation est généralement associée à un procès dʼidentification, de personnalisation de territoires prenant alors sens et devenant des « lieux » (Augé, Bourdieu). Elle contribue à les rendre familiers mais aussi à la construction dʼun sentiment de mise en sécurité. Elle est génératrice de conduites individuelles ou de pratiques collectives. ‘’ (Zetlaoui-Leger, J. 2012)
+Appropriation collective: ‘’Lʼappropriation est généralement associée à un procès dʼidentification, de personnalisation de territoires prenant alors sens et devenant des « lieux » (Augé, Bourdieu). Elle contribue à les rendre familiers, mais aussi à la construction dʼun sentiment de mise en sécurité. Elle est génératrice de conduites individuelles ou de pratiques collectives. ‘’ (Zetlaoui-Leger, J. 2012)
 
-Motif récurrents : Ici, le motif récurrent est défini comme étant une composante paysagère récurrente dans les représentations picturales se répétant à travers les grands courants. Les motifs récurrent permettent ainsi de déceler une signification culturelle et sociale. 
+Motif récurrent : Ici, le motif récurrent est défini comme étant une composante paysagère récurrente dans les représentations picturales se répétant à travers les grands courants. Les motifs récurrents permettent ainsi de déceler une signification culturelle et sociale. 
 
 **Méthodologie** 
 
-_Échantillon: La collecte des représentations picturales se limite à quelques œuvres par grands courants depuis l'époque précoloniale jsuqu'au oeuvre contemporaine. Cet échantillon est limité puisque le délai de la recherche est restreint. Les œuvres d’art ne représentent pas l’entièreté des œuvres d’art représentant le fleuve Saint-Laurent._ 
+_Échantillon: La collecte des représentations picturales se limite à quelques œuvres par grands courants depuis l'époque précoloniale jusqu'aux oeuvres contemporaines. Cet échantillon est limité puisque le délai de la recherche est restreint. Les œuvres d’art ne représentent pas l’entièreté des œuvres d’art représentant le fleuve Saint-Laurent._ 
 
-Étape 1 
+Étape 1 : Recherche iconographique
 
 Objectif :  Exploration de la dimension paysagère du fleuve Saint-Laurent à travers un échantillon de représentation pictural catégorisé en fonction des grands courants de l’histoire de l’art québécois et canadien. Les arts visuels peuvent à nouveau jouer un rôle à l’époque actuelle pour réévaluer et éventuellement nous aider collectivement à réinventer notre rapport à la nature, au paysage et à l’environnement (Gagnon, 2020) 
 
@@ -30,48 +30,59 @@ Grands courants identifiés ([Inspiré d'une exposition du MBAM](https://www.mba
 
 Pour consulter les oeuvres répertoriées, visitez la page iconographies du Saint-Laurent.
 
-Un cinquantaine de représentation du fleuve Saint-Laurent ont ainsi été répertorié pour couvrir l'ensemble des périodes historiques. Les oeuvres ont également été localisé sur une carte. Cet échantillonnage a permis d'identifier une région dans laquelle plusieurs oeuvres ont été réalisées à différentes époques données, à savoir la région de Charlevoix. 
+Une cinquantaine de représentations du fleuve Saint-Laurent ont ainsi été répertoriées pour couvrir l'ensemble des périodes historiques. Les oeuvres ont également été localisées sur une carte. Cet échantillonnage a permis d'identifier une région dans laquelle plusieurs oeuvres ont été réalisées à différentes époques données, à savoir la région de Charlevoix. 
 
  
-Étapes 2 : 
+Étapes 2 : Analyse des oeuvres
 
-Énoncée de départ : ‘’Les motifs récurrents de la représentation paysagère au sein de différents médiums (peinture, cinéma et télévision) permettent de déceler l'attachement et l'identification à des paysages particuliers, conditions primordiales de l'appropriation collective’’. (Montpetit, C., Poullaouec-Gonidec, P. & Saumier, G. (2002).)
+Énoncée de départ : ‘’les motifs récurrents de la représentation paysagère au sein de différents médiums (peinture, cinéma et télévision) permettent de déceler l'attachement et l'identification à des paysages particuliers, conditions primordiales de l'appropriation collective’’. (Montpetit, C., Poullaouec-Gonidec, P. & Saumier, G. (2002).)
 
 Objectif : Identifier les motifs récurrents des représentations picturales des paysages de la région de Charlevoix.
 
 Description du processus d'analyse
 
-Cela a été réalisé par une tempête d'idées. Les motifs récurrents (voir terminologie) ont d'abord été analysé et identifié de manière aléatoire. 
+Cela a été réalisé par une tempête d'idées. Les motifs récurrents (voir terminologie) ont d'abord été analysés et identifiés de manière aléatoire. 
 
-Motif récurrents identifiés :
+Motifs récurrents identifiés :
 
 La topographie : Montagnes, vallée, falaises, etc.
 La végétation : Arbres, massifs forestiers, plantes, champs, prairies, etc.
 Les saisons : Couleur et lumière.
-Architecture : Bâtiment agricoles, architecture vernaculaire, églises, etc.
+Architecture : Bâtiment agricole, architecture vernaculaire, églises, etc.
 Faune : Oiseaux, etc.
 Fleuve : Bateaux, vagues, etc.
 Infrastructures : Les routes, les ponts, etc. 
 
 Stratégie de classement :
 
-- Les motifs ont par la suite été classé selon leur positionnement sur l'oeuvre d'art à savoir sur le 1er plan, le 2ème plan et le troisième plan. (abandonnée)
+- Les motifs ont par la suite été classés selon leur positionnement sur l'oeuvre d'art à savoir sur le 1er plan, le 2e plan et le troisième plan. (abandonnée)
 - Catégorisation par thématique (abandonnée)
 - Nous avons établi une chronologie des motifs récurrents (abandonné)
 - Identification des éléments du paysage absent des représentations picturales (stratégie adoptée)
 
 Identification des éléments absents des représentations picturales :
 
-- La notion de mouvement : Les représentation picturale présente un cadre immobile alors que le paysage est composé d'éléments mobiles (marée, passage des bateaux, envolées des oiseaux migrateurs, etc.). Le paysage est habituellement perçu comme une séquence, un enchainement visuel lorsqu'on progresse dans l'espace. 
-- L’expérience paysagère : La dimension sensorielle et immersive d'un lieux/panorama. (Le son, les odeurs, le toucher, la vue etc.)
-- La mémoire qui rassemble les expériences collectives et individuelle avec un paysage donné. (Paysage d'hier, Paysage d'aujourd'hui, Paysage de demain)
+- La notion de mouvement : Les représentations picturales présentent un cadre immobile alors que le paysage est composé d'éléments mobiles (marée, passage des bateaux, envolées des oiseaux migrateurs, etc.). Le paysage est habituellement perçu comme une séquence, un enchainement visuel lorsqu'on progresse dans l'espace. 
+- L’expérience paysagère : La dimension sensorielle et immersive d'un lieu/panorama. (Le son, les odeurs, le toucher, la vue, etc.)
+- La mémoire qui rassemble les expériences collectives et individuelles avec un paysage donné. (Paysage d'hier, Paysage d'aujourd'hui, Paysage de demain)
 - Le paysage d’interstice : C'est à dire le paysage qui n'apparait pas dans les cadres de représentation des oeuvres. Ce qui échappe au point de vue.
 
 Constats :
 
-Le paysage s’insère dans un ensemble de dimensions qui dépasse largement le cadre de la représentation picturale. Les limites de ce cadre de représentation amène à un questionnement sur l'existence de limites et les angles de mort 
+Le paysage s’insère dans un ensemble de dimensions qui dépasse largement le cadre de la représentation picturale. Les limites de ce cadre de représentation amènent à un questionnement sur l'existence de limites et les angles morts. Les représentations picturales  sont limitées à l’intérieur d’un cadre prescrit par l’auteur. Cette limite engendre des paysages de l’ombre (soit des éléments du paysage importants absents des représentations picturales). Les peintures contiennent un pôle vériste ainsi qu’un pôle fantastique (faussant ainsi la réalité de la représentation). 
 
-[...] À suivre
+Étapes 3 : Conclusion sur la démarche
+
+Le paysage s’insère dans un ensemble de dimensions qui ne peut être entièrement représenté de manière immobile. Parmi ces dimensions qui échappent aux représentations picturales, on peut notamment citer :
+
+Le paysage d’interstice : Les lieux qui échappent au cadre de représentation. On peut ainsi parler de paysage résiduel ou de paysage invisible.
+Le mouvement : Le mouvement fait écho aux éléments mobiles du paysage ainsi que de la séquence des points de vues.
+L’expérience paysagère : Fais référence aux éléments sensoriels qui ne peuvent être compris qu'à travers une expérience d'immersion dans le paysage. 
+La mémoire : La relation collective et personnelle entretenue entre les habitants/visiteur d'un territoire. La mémoire renvoie à l'évolution des paysages. Le paysage d'hier, le paysage d'aujourd'hui et le paysage de demain.
+
+Étape 4 : Opérationnaliser la démarche à travers un enjeu 
+
+Compte tenu du temps limité associé à l'activité, cette étape n'a pas été complétée par l'équipe. L'idée était ici de travailler avec les dimensions identifiées aux courants de la démarche pour identifier et traiter des enjeux territoriaux. 
 
 **Références bibliographiques**
 
