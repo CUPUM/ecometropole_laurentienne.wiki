@@ -13,3 +13,6 @@ Température moyenne à la surface du golfe (oC) pour les saisons d’hiver (jan
 Source: Saucier et coll. 2008. "Modélisation de la circulation dans l’estuaire et le golfe du Saint-Laurent en réponse aux variations du débit d’eau douce et des vents" dans *Revue des sciences de l’eau*. En ligne: https://www.erudit.org/fr/revues/rseau/2009-v22-n2-rseau3113/037480ar/
 
 [![Evolution des glaces](https://img.youtube.com/vi/YoefWxPBTNE/0.jpg)](https://youtu.be/YoefWxPBTNE)
+
+
+![aristide_map.jpg](https://github.com/CUPUM/ecometropole_laurentienne/blob/main/images_wiki/aristide_map.jpg)
