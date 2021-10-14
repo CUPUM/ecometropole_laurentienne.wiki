@@ -53,7 +53,7 @@ Bien : parler de résilience, côté qu’on a encore le temps de se rattraper
 protéger versus cohabiter
 réaménager et construire (trouver les notions contraires, des catégories qui se discutent en paire)
 
-/Users/annabellesing/Desktop/245178407_3133067793578690_3376865208787651168_n.jpg
+![Environnement](https://github.com/CUPUM/ecometropole_laurentienne/blob/main/images_wiki/Environnement.jpg)
 
 
 Jeu 1 : Environnement - ****accessibilité**** - culturel 
@@ -98,7 +98,7 @@ ramener le fleuve comme un infrastructure ; donner l’accès dans un réseau d�
   
 pourquoi est -ce qu’on veut faire ça : de la stratégie à l’objectif ou de l’objectif à la stratégie
 
-/Users/annabellesing/Desktop/244441159_179312067719179_835293582580745386_n.jpg
+![Accessibilité](https://github.com/CUPUM/ecometropole_laurentienne/blob/main/images_wiki/Accessibilité.jpg)
 
 
 Jeu 1 : Environnement - accessibilité - ******culturel ******
@@ -127,4 +127,4 @@ Exemple des villages-relais : relais-histoire en rapport avec le fleuve
 Le fleuve St-Laurent : qui a accès ? Est-ce que les personnes les plus proches doivent avoir accès ou pas forcément ?
 Comment choisir des morceaux d’histoire pour les intégrer à la gouvernance ?
 
-/Users/annabellesing/Desktop/244172917_388449936088166_3538203540759393670_n.jpg 
+![Culture](https://github.com/CUPUM/ecometropole_laurentienne/blob/main/images_wiki/Culture.jpg)
