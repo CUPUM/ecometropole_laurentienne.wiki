@@ -23,6 +23,8 @@ Enviro + culture
 Acces + culture
 Enviro + culture + acces
 
+
+
 (voir schéma de la géographie des termes) 
  Environnement : 
 -	Résilience 
