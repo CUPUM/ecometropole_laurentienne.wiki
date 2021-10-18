@@ -23,6 +23,8 @@ Enviro + culture
 Acces + culture
 Enviro + culture + acces
 
+[https://github.com/CUPUM/ecometropole_laurentienne/blob/e175205fcf31f6234a7a3aac52d120fb3145e31e/Levesque-geo-terme.jpg]
+
 
 (voir schéma de la géographie des termes) 
  Environnement : 
