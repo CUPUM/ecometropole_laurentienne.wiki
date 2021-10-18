@@ -24,7 +24,6 @@ Acces + culture
 Enviro + culture + acces
 
 
-
 (voir schéma de la géographie des termes) 
  Environnement : 
 -	Résilience 
@@ -154,4 +153,4 @@ Culture :
 -	Développement urbain
 -	gouvernance locale
 -	
-AJOUTER LES STRATÉGIES SELON LES TERMES 
+AJOUTER LES STRATÉGIES SELON LES TERMES (voir page phase 3 dans le wiki)
