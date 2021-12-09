@@ -5,3 +5,4 @@ Quelques rapports et liens qui présentent l'état de la biodiversité (son déc
 * https://fr.davidsuzuki.org/wp-content/uploads/sites/3/2018/11/Le-ro%CC%82le-des-infrastructures-naturelles.pdf
 * https://ici.radio-canada.ca/nouvelle/1830783/ecosystemes-habitats-naturels-region-protection-metropole
 * MILIEUX HUMIDES : https://ici.radio-canada.ca/nouvelle/720283/milieux-humides-montreal-banlieue
+* Urbanisation de la CMM : https://www.canadiangeographic.ca/article/mapping-40-years-canadian-urban-expansion
