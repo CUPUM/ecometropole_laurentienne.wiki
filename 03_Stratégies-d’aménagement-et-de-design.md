@@ -1,4 +1,4 @@
-### Atlas des Stratégies spatiales : écolaurentien
+## Atlas des Stratégies spatiales : écolaurentien
 
 Exister, Durer, se perpétuer, VIVRE ! (Reeves)
 ## Vision Laurentienne
