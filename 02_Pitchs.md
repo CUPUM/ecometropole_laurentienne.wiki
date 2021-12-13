@@ -23,7 +23,7 @@ Et en tant que futur designer urbain ou futur professionnel de l'aménagement, i
 
 # Biodiversité fluviale
 
-## ntroduction
+## Introduction
 
 Bonjour tout le monde. Comme vous le savez sûrement, le fleuve Saint-Laurent est une grande richesse économique, social, culturel et environnemental, et ce à proximité de nous.  
 
