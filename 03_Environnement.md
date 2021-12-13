@@ -1,4 +1,4 @@
-# Causes de vulnérabilité des espèces menacées du Fleuve Saint Laurent
+# Causes des vulnérabilités, espèces menacées du Fleuve Saint Laurent
 
 Tableau 1 - Causes de vulnérabilité des espèces menacées du Fleuve Saint-Laurent par catégorie
 
