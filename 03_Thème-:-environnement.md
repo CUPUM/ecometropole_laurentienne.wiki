@@ -73,7 +73,7 @@ Environnement et Changement climatique Canada, ministère de l’Environnement e
 (https://publications.gc.ca/collections/collection_2021/eccc/En154-53-2020-fra.pdf) 
 [^2] Shields, A. (2019). Le Saint-Laurent souffre déjà du réchauffement climatique. Le Devoir. Consulté le 16 septembre, 2021, sur  (https://www.ledevoir.com/societe/environnement/566166/le-saint-laurent-a-l-heure-des-bouleversements-climatiques)
 
-# Les berges (quelques donées)
+# Les berges (quelques données)
 
 Tableau 1 - Types de berge par longueur et quantité de segments
 
