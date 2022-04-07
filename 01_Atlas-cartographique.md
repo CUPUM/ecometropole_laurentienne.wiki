@@ -101,4 +101,4 @@ son quartier selon des thématiques spécifiques et en proposant de nouvelles co
 
 ![](https://decolonialatlas.files.wordpress.com/2017/04/watershedsnorthamerica.png?w=640)
 
-![](https://decolonialatlas.files.wordpress.com/2017/04/watershedsnorthamerica.png?w=640)
+![](https://assets.weforum.org/editor/PjOwlUqT6XpAB0xu6vVByPR25a2wArbynXTttknsCiA.png)
