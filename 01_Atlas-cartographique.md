@@ -94,3 +94,9 @@ Source : Exposition Terrains de Cartographie, cartographie stratigraphique de Pa
 Source : L’artiste Dennis Wood, dans l’ouvrage Everything Sings, va cartographier une multitude de dimensions de
 son quartier selon des thématiques spécifiques et en proposant de nouvelles conventions cartographiques,
 2013.
+
+![](https://en.wikipedia.org/wiki/St._Lawrence_River#/media/File:Champlain_Sea.png)
+
+![](https://media.cheggcdn.com/study/5ce/5cee907c-42d7-44f9-8d71-0607e8745bdf/image.png)
+
+![](https://decolonialatlas.files.wordpress.com/2017/04/watershedsnorthamerica.png?w=640)
